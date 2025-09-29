@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мужская парикмахерская — Барбершоп «Old Town»</title>
+  <meta name="description" content="Современный барбершоп: стрижки, укладки, уход за бородой. Онлайн-запись, подарочные сертификаты и честные цены." />
+  <meta property="og:title" content="Барбершоп «Old Town»" />
+  <meta property="og:description" content="Стрижки, борода, уход. Онлайн-запись за 30 секунд." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><path fill=%22%23000%22 d=%22M32 6a8 8 0 0 0-8 8v6H8v10c0 10.5 7.5 19.4 17.4 21.3a6 6 0 0 0 11.2 0C46.5 49.4 54 40.5 54 30V20H40v-6a8 8 0 0 0-8-8Z%22/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Barbershop",
+    "name": "Барбершоп «Old Town»",
+    "image": "assets/og.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Центральная, 10",
+      "addressLocality": "Ваш город",
+      "postalCode": "000000",
+      "addressCountry": "RU"
+    },
+    "telephone": "+7 900 000-00-00",
+    "url": "https://example.com",
+    "priceRange": "$$",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "10:00",
+      "closes": "21:00"
+    },{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday","Sunday"],
+      "opens": "11:00",
+      "closes": "19:00"
+    }]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="На главную">Old Town</a>
+      <nav class="nav" aria-label="Главное меню">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="menu">Меню</button>
+        <ul id="menu" class="nav__list">
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#masters">Мастера</a></li>
+          <li><a href="#prices">Цены</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#booking">Запись</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#booking">Записаться</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1>Стрижка, как тебе идёт</h1>
+        <p>Классика и современность: барберинг без компромиссов. Напиток — за наш счёт.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#booking">Онлайн‑запись</a>
+          <a class="btn btn--ghost" href="#prices">Посмотреть цены</a>
+        </div>
+        <ul class="trust">
+          <li>🕒 30–60 мин на услугу</li>
+          <li>⭐ 4.9/5 рейтинг</li>
+          <li>📍 Центр города</li>
+        </ul>
+      </div>
+      <div class="hero__media" role="img" aria-label="Стилизация: барбер стрижёт клиента">
+        <div class="hero__card">Мужская стрижка</div>
+        <div class="hero__card">Уход за бородой</div>
+        <div class="hero__card">Королевское бритьё</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Услуги</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Мужская стрижка</h3>
+          <p>Консультация, мытьё, стайлинг. Под вашу форму головы и образ.</p>
+        </article>
+        <article class="card">
+          <h3>Стрижка + борода</h3>
+          <p>Комплексный уход: выравнивание, контур, горячее полотенце.</p>
+        </article>
+        <article class="card">
+          <h3>Королевское бритьё</h3>
+          <p>Опасная бритва, распаривание, уход за кожей.</p>
+        </article>
+        <article class="card">
+          <h3>Детская стрижка</h3>
+          <p>Аккуратно и терпеливо. Детям будет комфортно.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="masters" class="section section--alt">
+    <div class="container">
+      <h2>Мастера</h2>
+      <div class="grid masters">
+        <article class="master">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" alt="Барбер Алексей" loading="lazy">
+          <div>
+            <h3>Алексей</h3>
+            <p>10 лет опыта, специализация — классические формы и fade.</p>
+          </div>
+        </article>
+        <article class="master">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80" alt="Барбер Марк" loading="lazy">
+          <div>
+            <h3>Марк</h3>
+            <p>Точная геометрия, бороды любой сложности, машинные техники.</p>
+          </div>
+        </article>
+        <article class="master">
+          <img src="https://images.unsplash.com/photo-1518806118471-f28b20a1d79d?w=600&q=80" alt="Барбер Тимур" loading="lazy">
+          <div>
+            <h3>Тимур</h3>
+            <p>Современные тренды, текстурные стрижки, укладки на каждый день.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="section">
+    <div class="container">
+      <h2>Цены</h2>
+      <div class="table-wrap" role="region" aria-label="Таблица цен" tabindex="0">
+        <table class="price-table">
+          <thead>
+            <tr><th>Услуга</th><th>Время</th><th>Цена</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Мужская стрижка</td><td>45–60 мин</td><td>1800 ₽</td></tr>
+            <tr><td>Стрижка + борода</td><td>60–75 мин</td><td>2600 ₽</td></tr>
+            <tr><td>Королевское бритьё</td><td>40–50 мин</td><td>1400 ₽</td></tr>
+            <tr><td>Детская стрижка</td><td>30–40 мин</td><td>1400 ₽</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section section--alt">
+    <div class="container">
+      <h2>Галерея</h2>
+      <div class="gallery">
+        <figure><img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=900&q=80" alt="Пример стрижки 1" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=900&q=80" alt="Пример стрижки 2" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1520975954732-35dd22f201cf?w=900&q=80" alt="Пример стрижки 3" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1520975928316-56cda97d71e5?w=900&q=80" alt="Пример стрижки 4" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="section">
+    <div class="container">
+      <h2>Онлайн‑запись</h2>
+      <p>Выберите услугу и удобное время. Мы подтвердим запись по телефону или в мессенджере.</p>
+      <form id="booking-form" class="form" novalidate>
+        <div class="form__row">
+          <label>Имя
+            <input type="text" name="name" placeholder="Иван" required>
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" placeholder="+7 900 000-00-00" required pattern="^[+0-9\s()-]{10,}$">
+          </label>
+        </div>
+        <div class="form__row">
+          <label>Услуга
+            <select name="service" required>
+              <option value="">— Выберите —</option>
+              <option>Мужская стрижка</option>
+              <option>Стрижка + борода</option>
+              <option>Королевское бритьё</option>
+              <option>Детская стрижка</option>
+            </select>
+          </label>
+          <label>Дата
+            <input type="date" name="date" required>
+          </label>
+          <label>Время
+            <select name="time" required id="time-slots">
+              <option value="">— Сначала выберите дату —</option>
+            </select>
+          </label>
+        </div>
+        <label>Комментарий
+          <textarea name="comment" rows="3" placeholder="Пожелания по стрижке..."></textarea>
+        </label>
+        <div class="form__actions">
+          <button type="submit" class="btn">Записаться</button>
+          <p class="form__hint">Нажимая «Записаться», вы соглашаетесь с <a href="#policy">политикой конфиденциальности</a>.</p>
+        </div>
+        <output id="form-msg" role="status" aria-live="polite"></output>
+      </form>
+    </div>
+  </section>
+
+  <section id="contacts" class="section section--alt">
+    <div class="container contacts">
+      <div>
+        <h2>Контакты</h2>
+        <ul class="list">
+          <li><strong>Адрес:</strong> ул. Центральная, 10</li>
+          <li><strong>Телефон:</strong> <a href="tel:+79000000000">+7 900 000‑00‑00</a></li>
+          <li><strong>Часы:</strong> Пн–Пт 10:00–21:00, Сб–Вс 11:00–19:00</li>
+          <li><strong>Соцсети:</strong> <a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="VK">VK</a> · <a href="#" aria-label="Telegram">Telegram</a></li>
+        </ul>
+      </div>
+      <iframe class="map" title="Карта проезда" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Москва%20Центральная%2010&output=embed"></iframe>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top">Old Town</a>
+      <nav aria-label="Нижнее меню" class="footer-nav">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#booking">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <p id="policy">© <span data-year></span> Барбершоп «Old Town». Все права защищены. Политика конфиденциальности.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Наверх">↑</button>
+</body>
+</html>
